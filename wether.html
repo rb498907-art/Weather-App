@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="wether.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="weather-card">
+      <div class="brand">
+        <div class="brand__icon">☀️</div>
+        <div>
+          <h1>Weather now</h1>
+          <p>Search a city for the latest weather</p>
+        </div>
+      </div>
+      <form id="searchForm" class="search-form">
+        <input id="cityInput" type="text" placeholder="Enter city name" aria-label="City name" required>
+        <button type="submit">Search</button>
+      </form>
+      <div id="weatherInfo" class="weather-info hidden">
+        <div class="weather-main">
+          <div>
+            <p class="weather-city" id="cityName"></p>
+            <p class="weather-desc" id="weatherDesc"></p>
+          </div>
+          <img id="weatherIcon" alt="Weather icon" class="weather-icon" src="" />
+        </div>
+        <div class="weather-details">
+          <div class="detail-card">
+            <span>Temperature</span>
+            <strong id="temp"></strong>
+          </div>
+          <div class="detail-card">
+            <span>Feels like</span>
+            <strong id="feelsLike"></strong>
+          </div>
+          <div class="detail-card">
+            <span>Humidity</span>
+            <strong id="humidity"></strong>
+          </div>
+          <div class="detail-card">
+            <span>Wind</span>
+            <strong id="wind"></strong>
+          </div>
+        </div>
+      </div>
+      <div id="message" class="message"></div>
+    </section>
+  </main>
+  <script src="weather.js"></script>
+</body>
+</html>
